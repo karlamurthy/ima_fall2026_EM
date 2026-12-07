@@ -33,7 +33,21 @@
     a:hover {
       color: #a31346;
     }
+.photos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+  }
 
+  .photos img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
+  .text {
+    max-width: 600px;
+  }
   </style>
 <body>
     <nav>
